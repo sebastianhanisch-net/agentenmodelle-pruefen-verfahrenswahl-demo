@@ -43,8 +43,8 @@ def test_zaehlungen_des_aufbaus():
 
 
 def test_footer_und_port():
-    assert "Port 9664" in README
-    assert "port = 9664" in (ROOT / ".streamlit" / "config.toml").read_text(encoding="utf-8")
+    assert "--server.port 9664" in README
+    assert "port" not in (ROOT / ".streamlit" / "config.toml").read_text(encoding="utf-8")  # die Cloud erwartet 8501
 
 
 def test_genannte_testdateien_gibt_es():

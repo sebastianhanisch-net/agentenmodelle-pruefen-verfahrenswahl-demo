@@ -92,7 +92,7 @@ Die Suite hat 222 Tests.
 | `apv_zitate.py`, `apv_baender.json` | wörtliche Ausschnitte aus den vier Quell-READMEs |
 | `apv_constants.py`, `apv_presets.py` | Auswahllisten, Presets, Permalink |
 | `apv_visualization.py`, `apv_layout.py`, `apv_pdf_export.py` | Abbildung, fester Kopf, PDF |
-| `.github/workflows/tests.yml`, `.streamlit/config.toml` | CI, Port und Einstellungen |
+| `.github/workflows/tests.yml`, `.streamlit/config.toml` | CI und Einstellungen |
 | `requirements.txt`, `requirements-dev.txt` | Laufzeit; dazu pytest für die Tests |
 | `tests/` | siehe Verifikation |
 
@@ -103,7 +103,7 @@ python3 -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
 
 pip install -r requirements.txt
-streamlit run app.py              # Port 9664 (.streamlit/config.toml)
+streamlit run app.py --server.port 9664
 ```
 
 ## Tests ausführen
